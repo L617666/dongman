@@ -1,7 +1,12 @@
 ﻿<template>
 	<div>
-		<div class="container" :style='{"minHeight":"100vh","alignItems":"center","background":"url(http://codegen.caihongy.cn/20231128/5a94f436dc0b45ac9c63ac27350c72e9.webp)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
-			<el-form v-if="pageFlag=='register'" :style='{"padding":"20px","boxShadow":"0 1px 6px rgba(64, 158, 255, .8)","backdrop-filter":"blur(6px)","margin":"50px 0","borderRadius":"10px","background":"rgba(255, 255, 255, 0.3)","width":"600px","height":"auto"}' ref="rgsForm" class="rgs-form" :model="rgsForm" :rules="rules">
+		<div class="container admin-register-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(/dongman/upload/donghua/banner-kehuan.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
+			<div class="admin-register-side">
+				<div class="admin-register-mark">ADMIN</div>
+				<div class="admin-register-title">创建平台账号</div>
+				<div class="admin-register-desc">完善用户资料后即可进入动漫交流平台，参与订阅、收藏与社区互动。</div>
+			</div>
+			<el-form v-if="pageFlag=='register'" :style='{"padding":"20px","boxShadow":"0 1px 6px rgba(64, 158, 255, .8)","backdrop-filter":"blur(6px)","margin":"50px 0","borderRadius":"10px","background":"rgba(255, 255, 255, 0.3)","width":"600px","height":"auto"}' ref="rgsForm" class="rgs-form admin-register-card" :model="ruleForm" :rules="rules">
 				<div v-if="true" :style='{"width":"100%","margin":"0 0 10px 0","lineHeight":"64px","fontSize":"30px","color":"#111","textAlign":"center"}' class="title">动漫交流平台注册</div>
 				<el-form-item :style='{"width":"80%","padding":"0","margin":"0 auto 15px","height":"auto"}' class="list-item" v-if="tableName=='yonghu'">
 					<div v-if="false" :style='{"width":"64px","lineHeight":"44px","fontSize":"14px","position":"relative","color":"rgba(64, 158, 255, 1)"}' class="lable" :class="changeRules('yonghuming')?'required':''">用户名：</div>
@@ -182,7 +187,7 @@ export default {
 <style lang="scss" scoped>
 	.container {
 	  position: relative;
-	  background: url(http://codegen.caihongy.cn/20231128/5a94f436dc0b45ac9c63ac27350c72e9.webp);
+	  background: url(/dongman/upload/donghua/banner-kehuan.jpg);
 
 		.el-date-editor.el-input {
 		  width: 100%;
@@ -281,6 +286,212 @@ export default {
 		  		  text-align: center;
 		  		  height: 160px;
 		  		}
+
+		&.admin-register-page {
+			padding: 48px 7vw;
+			overflow: hidden;
+			gap: min(7vw, 92px);
+			justify-content: center !important;
+			background: #f1f5f9 !important;
+		}
+
+		&.admin-register-page::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background:
+				linear-gradient(110deg, #1e293b 0%, #1e293b 43%, rgba(241, 245, 249, 0.96) 43%, rgba(241, 245, 249, 0.96) 100%),
+				url(/dongman/upload/donghua/banner-kehuan.jpg) center / cover no-repeat;
+			z-index: 0;
+		}
+
+		.admin-register-side {
+			position: relative;
+			z-index: 1;
+			width: min(42vw, 520px);
+			color: #fff;
+		}
+
+		.admin-register-side::before {
+			content: "";
+			display: block;
+			width: 76px;
+			height: 76px;
+			margin-bottom: 28px;
+			border-radius: 20px;
+			background: linear-gradient(135deg, #38bdf8, #2563eb);
+			box-shadow: 0 22px 50px rgba(37, 99, 235, 0.36);
+		}
+
+		.admin-register-mark {
+			width: fit-content;
+			margin-bottom: 20px;
+			padding: 8px 16px;
+			border: 1px solid rgba(147, 197, 253, 0.45);
+			border-radius: 999px;
+			color: #bfdbfe;
+			background: rgba(15, 23, 42, 0.28);
+			font-size: 13px;
+			font-weight: 800;
+			letter-spacing: 0;
+		}
+
+		.admin-register-title {
+			max-width: 430px;
+			font-size: 44px;
+			line-height: 1.15;
+			font-weight: 900;
+			letter-spacing: 0;
+		}
+
+		.admin-register-desc {
+			max-width: 420px;
+			margin-top: 18px;
+			color: #cbd5e1;
+			font-size: 17px;
+			line-height: 1.8;
+		}
+
+		.admin-register-card {
+			position: relative !important;
+			z-index: 1;
+			width: min(460px, 100%) !important;
+			max-height: calc(100vh - 96px);
+			margin: 0 !important;
+			padding: 42px 38px 34px !important;
+			overflow-y: auto;
+			border: 1px solid #e2e8f0 !important;
+			border-radius: 16px !important;
+			background: #fff !important;
+			box-shadow: 0 28px 70px rgba(15, 23, 42, 0.18) !important;
+			backdrop-filter: none !important;
+		}
+
+		.admin-register-card .title {
+			margin: 0 0 30px !important;
+			color: #0f172a !important;
+			text-align: left !important;
+			font-size: 28px !important;
+			line-height: 1.25 !important;
+			font-weight: 900 !important;
+		}
+
+		.admin-register-card .list-item {
+			width: 100% !important;
+			margin: 0 0 16px !important;
+			padding: 0 !important;
+		}
+
+		.admin-register-card ::v-deep .el-form-item__content {
+			display: block;
+			width: 100%;
+		}
+
+		.admin-register-card .el-input,
+		.admin-register-card .el-select {
+			width: 100% !important;
+		}
+
+		.admin-register-card .el-input ::v-deep .el-input__inner,
+		.admin-register-card .el-select ::v-deep .el-input__inner,
+		.admin-register-card .el-date-editor ::v-deep .el-input__inner {
+			width: 100% !important;
+			min-width: 0 !important;
+			height: 46px !important;
+			padding: 0 16px !important;
+			border: 1px solid #cbd5e1 !important;
+			border-radius: 12px !important;
+			background: #fff !important;
+			color: #0f172a !important;
+			font-size: 15px !important;
+			outline: none;
+			transition: border-color 0.2s ease, box-shadow 0.2s ease;
+		}
+
+		.admin-register-card .el-input ::v-deep .el-input__inner:focus,
+		.admin-register-card .el-select ::v-deep .el-input__inner:focus {
+			border-color: #3b82f6 !important;
+			box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+		}
+
+		.admin-register-card ::v-deep .upload .upload-img,
+		.admin-register-card ::v-deep .el-upload-list .el-upload-list__item,
+		.admin-register-card ::v-deep .el-upload .el-icon-plus {
+			width: 124px !important;
+			height: 78px !important;
+			border: 1px dashed #93c5fd !important;
+			border-radius: 12px !important;
+			background: #f8fafc !important;
+			color: #3b82f6 !important;
+			font-size: 28px !important;
+			line-height: 78px !important;
+		}
+
+		.admin-register-card .r-btn {
+			width: 100% !important;
+			height: 46px !important;
+			margin: 22px 0 0 !important;
+			border: 0 !important;
+			border-radius: 30px !important;
+			background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+			box-shadow: 0 16px 30px rgba(37, 99, 235, 0.24) !important;
+			color: #fff !important;
+			font-size: 16px !important;
+			font-weight: 800 !important;
+			transition: transform 0.2s ease, filter 0.2s ease;
+		}
+
+		.admin-register-card .r-btn:hover {
+			filter: brightness(1.08);
+			transform: translateY(-1px);
+		}
+
+		.admin-register-card .r-login {
+			width: auto !important;
+			margin: 18px 0 0 !important;
+			padding: 0 !important;
+			color: #2563eb !important;
+			text-align: left !important;
+			font-size: 14px !important;
+			font-weight: 700;
+			text-decoration: none !important;
+		}
+
+		.admin-register-card .r-login:hover {
+			color: #1d4ed8 !important;
+		}
+
+		@media (max-width: 940px) {
+			&.admin-register-page {
+				padding: 32px 20px;
+				flex-direction: column;
+				gap: 24px;
+			}
+
+			&.admin-register-page::before {
+				background: linear-gradient(180deg, #1e293b 0%, #1e293b 38%, #f1f5f9 38%, #f1f5f9 100%);
+			}
+
+			.admin-register-side {
+				width: min(100%, 420px);
+			}
+
+			.admin-register-side::before {
+				width: 56px;
+				height: 56px;
+				margin-bottom: 18px;
+				border-radius: 16px;
+			}
+
+			.admin-register-title {
+				font-size: 32px;
+			}
+
+			.admin-register-card {
+				max-height: none;
+				overflow: visible;
+			}
+		}
 	}
 	.required {
 		position: relative;

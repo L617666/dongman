@@ -1,6 +1,6 @@
 ﻿<template>
   <div>
-    <div class="container admin-login-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(http://codegen.caihongy.cn/20231128/5a94f436dc0b45ac9c63ac27350c72e9.webp)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":" center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
+    <div class="container admin-login-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(/dongman/upload/donghua/banner-kehuan.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":" center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
       <div class="admin-login-side">
         <div class="admin-login-mark">ADMIN</div>
         <div class="admin-login-title">后台管理中心</div>
@@ -132,7 +132,7 @@ export default {
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-      background: url(http://codegen.caihongy.cn/20231128/5a94f436dc0b45ac9c63ac27350c72e9.webp);
+      background: url(/dongman/upload/donghua/banner-kehuan.jpg);
         
   .list-item ::v-deep  .el-input .el-input__inner {
 		border: 1px solid ;
@@ -200,7 +200,7 @@ export default {
     inset: 0;
     background:
       linear-gradient(110deg, #1e293b 0%, #1e293b 43%, rgba(241, 245, 249, 0.96) 43%, rgba(241, 245, 249, 0.96) 100%),
-      url(http://codegen.caihongy.cn/20231128/5a94f436dc0b45ac9c63ac27350c72e9.webp) center / cover no-repeat;
+      url(/dongman/upload/donghua/banner-kehuan.jpg) center / cover no-repeat;
     z-index: 0;
   }
 

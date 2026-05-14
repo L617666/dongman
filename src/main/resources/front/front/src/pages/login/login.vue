@@ -1,6 +1,6 @@
 ﻿<template>
 <div>
-	<div class="container front-login-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
+	<div class="container front-login-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(/dongman/upload/donghua/banner-jianlai-fanren.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
 		<div class="front-login-visual">
 			<div class="front-login-badge">ACG COMMUNITY</div>
 			<div class="front-login-heading">动漫交流平台</div>
@@ -191,7 +191,7 @@ export default {
 <style rel="stylesheet/scss" lang="scss" scoped>
 	.container {
 		position: relative;
-		background: url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg);
+		background: url(/dongman/upload/donghua/banner-jianlai-fanren.jpg);
 		
 		.el-form-item {
 		  & ::v-deep  .el-form-item__content {
@@ -281,7 +281,7 @@ export default {
 			inset: 0;
 			background:
 				linear-gradient(115deg, rgba(250, 249, 248, 0.96) 0%, rgba(250, 249, 248, 0.9) 48%, rgba(219, 234, 254, 0.82) 100%),
-				url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg) center / cover no-repeat;
+				url(/dongman/upload/donghua/banner-jianlai-fanren.jpg) center / cover no-repeat;
 			z-index: 0;
 		}
 
@@ -311,7 +311,7 @@ export default {
 			border-radius: 16px;
 			background:
 				linear-gradient(135deg, rgba(59, 130, 246, 0.9), rgba(37, 99, 235, 0.92)),
-				url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg) center / cover no-repeat;
+				url(/dongman/upload/donghua/doupo.jpg) center / cover no-repeat;
 			box-shadow: 0 18px 40px rgba(37, 99, 235, 0.25);
 		}
 

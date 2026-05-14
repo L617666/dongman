@@ -1,9 +1,14 @@
 ﻿<template>
 	<div>
 
-	<div class="container" :style='{"minHeight":"100vh","alignItems":"center","background":"url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
-        <el-form class='rgs-form' v-if="pageFlag=='security1'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
-			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</p></div>
+	<div class="container front-register-page" :style='{"minHeight":"100vh","alignItems":"center","background":"url(/dongman/upload/donghua/banner-jianlai-fanren.jpg)","display":"flex","width":"100%","backgroundSize":"cover","backgroundPosition":"center center","backgroundRepeat":"no-repeat","justifyContent":"center"}'>
+		<div class="front-register-visual">
+			<div class="front-register-badge">ACG COMMUNITY</div>
+			<div class="front-register-heading">加入动漫交流平台</div>
+			<div class="front-register-subtitle">收藏喜欢的国漫作品，订阅更新提醒，也把你的热爱留在社区里。</div>
+		</div>
+        <el-form class='rgs-form front-auth-card' v-if="pageFlag=='security1'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
+			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</div>
 			<el-form-item :style='{"width":"80%","padding":"0","margin":"0 auto 15px","height":"auto"}' prop="username">
 				<div v-if="true" :style='{"padding":"0 10px","color":"#333","textAlign":"right","background":"none","display":"inline-block","width":"90px","lineHeight":"36px","fontSize":"14px"}'>账号：</div>
 				<el-input v-model="forgetForm.username" placeholder="请您输入账号" />
@@ -11,8 +16,8 @@
 			<el-button :style='{"border":"0","cursor":"pointer","padding":"0 24px","margin":"20px 0px 0 8vw","outline":"none","color":"#fff","borderRadius":"4px","background":"#ff3d00","display":"inline-block","width":"350px","fontSize":"16px","height":"44px"}' type="primary" @click="getSecurity()">下一步</el-button>
 			<router-link :style='{"cursor":"pointer","padding":"0 20px","margin":"20px 0 20px","color":"#999","textAlign":"center","display":"inline-block","width":"100%","lineHeight":"1","fontSize":"14px","textDecoration":"none"}' to="/login">已有账户登录</router-link>
         </el-form>
-		<el-form class='rgs-form' v-if="pageFlag=='security2'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
-			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</p></div>
+		<el-form class='rgs-form front-auth-card' v-if="pageFlag=='security2'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
+			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</div>
 			<el-form-item :style='{"width":"80%","padding":"0","margin":"0 auto 15px","height":"auto"}' prop="pquestion">
 				<div v-if="true" :style='{"padding":"0 10px","color":"#333","textAlign":"right","background":"none","display":"inline-block","width":"90px","lineHeight":"36px","fontSize":"14px"}'>密保问题：</div>
 				<el-input readonly v-model="registerForm.pquestion" placeholder="密保问题" />
@@ -24,8 +29,8 @@
 			<el-button :style='{"border":"0","cursor":"pointer","padding":"0 24px","margin":"20px 0px 0 8vw","outline":"none","color":"#fff","borderRadius":"4px","background":"#ff3d00","display":"inline-block","width":"350px","fontSize":"16px","height":"44px"}' type="primary" @click="validateSecurity()">下一步</el-button>
 			<router-link :style='{"cursor":"pointer","padding":"0 20px","margin":"20px 0 20px","color":"#999","textAlign":"center","display":"inline-block","width":"100%","lineHeight":"1","fontSize":"14px","textDecoration":"none"}' to="/login">已有账户登录</router-link>
 		</el-form>
-        <el-form class='rgs-form' v-if="pageFlag=='security3'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
-			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</p></div>
+        <el-form class='rgs-form front-auth-card' v-if="pageFlag=='security3'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}'>
+			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>找回密码</div>
 			<el-form-item :style='{"width":"80%","padding":"0","margin":"0 auto 15px","height":"auto"}' prop="newpassword">
 				<div v-if="true" :style='{"padding":"0 10px","color":"#333","textAlign":"right","background":"none","display":"inline-block","width":"90px","lineHeight":"36px","fontSize":"14px"}'>新密码：</div>
 				<el-input v-model="registerForm.newpassword" type="password" placeholder="请您输入新密码" />
@@ -37,9 +42,9 @@
 			<el-button :style='{"border":"0","cursor":"pointer","padding":"0 24px","margin":"20px 0px 0 8vw","outline":"none","color":"#fff","borderRadius":"4px","background":"#ff3d00","display":"inline-block","width":"350px","fontSize":"16px","height":"44px"}' type="primary" @click="updatePassword()">修改密码</el-button>
 			<router-link :style='{"cursor":"pointer","padding":"0 20px","margin":"20px 0 20px","color":"#999","textAlign":"center","display":"inline-block","width":"100%","lineHeight":"1","fontSize":"14px","textDecoration":"none"}' to="/login">已有账户登录</router-link>
         </el-form>
-		<el-form class='rgs-form' v-if="pageFlag=='register'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}' ref="registerForm" :model="registerForm" :rules="rules">
+		<el-form class='rgs-form front-auth-card' v-if="pageFlag=='register'" :style='{"padding":"50px 0 20px","boxShadow":"0px 26px 26px -30px #999","margin":"120px auto 60px","borderRadius":"12px","background":"radial-gradient(circle, rgba(245,245,245,1) 0%, rgba(255,255,255,1) 50%, rgba(245,245,245,1) 100%)","width":"35vw","position":"relative","height":"auto"}' ref="registerForm" :model="registerForm" :rules="rules">
 			<div v-if="false" :style='{"width":"100%","margin":"0 0 10px 0","lineHeight":"44px","fontSize":"20px","color":"rgba(64, 158, 255, 1)","textAlign":"center"}'>USER / REGISTER</div>
-			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>动漫交流平台注册</p></div>
+			<div v-if="true" :style='{"margin":"20px auto 10px","color":"#333","top":"-100px","textAlign":"center","width":"100%","letterSpacing":"4px","lineHeight":"44px","fontSize":"36px","position":"absolute"}'>动漫交流平台注册</div>
 			<el-form-item :style='{"width":"80%","padding":"0","margin":"0 auto 15px","height":"auto"}' v-if="tableName=='yonghu'" prop="yonghuming">
 				<div v-if="true" :style='{"padding":"0 10px","color":"#333","textAlign":"right","background":"none","display":"inline-block","width":"90px","lineHeight":"36px","fontSize":"14px"}' :class="changeRules('yonghuming')?'required':''">用户名：</div>
 				<el-input v-model="registerForm.yonghuming"  placeholder="请输入用户名" />
@@ -306,7 +311,7 @@ export default {
 <style rel="stylesheet/scss" lang="scss" scoped>
 	.container {
 		position: relative;
-		background: url(http://codegen.caihongy.cn/20231014/825464b6febd4bf2946d4b4b656195e3.jpg);
+		background: url(/dongman/upload/donghua/banner-jianlai-fanren.jpg);
 		
 		.el-input {
 		  width: auto;
@@ -435,6 +440,235 @@ export default {
 		  		  text-align: center;
 		  		  height: 60px;
 		  		}
+
+		&.front-register-page {
+			padding: 48px 7vw;
+			overflow: hidden;
+			gap: min(7vw, 84px);
+			background: #faf9f8 !important;
+			justify-content: center !important;
+			align-items: center !important;
+		}
+
+		&.front-register-page::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background:
+				linear-gradient(115deg, rgba(250, 249, 248, 0.96) 0%, rgba(250, 249, 248, 0.9) 48%, rgba(219, 234, 254, 0.82) 100%),
+				url(/dongman/upload/donghua/banner-jianlai-fanren.jpg) center / cover no-repeat;
+			z-index: 0;
+		}
+
+		.front-register-visual {
+			position: relative;
+			z-index: 1;
+			width: min(46vw, 560px);
+			min-height: 430px;
+			padding: 56px;
+			border: 1px solid rgba(255, 255, 255, 0.78);
+			border-radius: 16px;
+			background: rgba(255, 255, 255, 0.56);
+			box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+			backdrop-filter: blur(18px);
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		}
+
+		.front-register-visual::after {
+			content: "";
+			position: absolute;
+			right: 36px;
+			bottom: 34px;
+			width: 132px;
+			height: 132px;
+			border-radius: 16px;
+			background:
+				linear-gradient(135deg, rgba(59, 130, 246, 0.86), rgba(37, 99, 235, 0.9)),
+				url(/dongman/upload/donghua/doupo.jpg) center / cover no-repeat;
+			box-shadow: 0 18px 40px rgba(37, 99, 235, 0.25);
+		}
+
+		.front-register-badge {
+			width: fit-content;
+			margin-bottom: 22px;
+			padding: 8px 16px;
+			border: 1px solid #bfdbfe;
+			border-radius: 999px;
+			color: #2563eb;
+			background: #eff6ff;
+			font-size: 13px;
+			font-weight: 800;
+			letter-spacing: 0;
+		}
+
+		.front-register-heading {
+			max-width: 420px;
+			color: #0f172a;
+			font-size: 44px;
+			line-height: 1.15;
+			font-weight: 900;
+			letter-spacing: 0;
+		}
+
+		.front-register-subtitle {
+			max-width: 390px;
+			margin-top: 18px;
+			color: #475569;
+			font-size: 17px;
+			line-height: 1.8;
+		}
+
+		.front-auth-card {
+			position: relative !important;
+			z-index: 1;
+			width: min(460px, 100%) !important;
+			max-height: calc(100vh - 96px);
+			margin: 0 !important;
+			padding: 42px 40px 32px !important;
+			overflow-y: auto;
+			border: 1px solid rgba(226, 232, 240, 0.9) !important;
+			border-radius: 16px !important;
+			background: rgba(255, 255, 255, 0.94) !important;
+			box-shadow: 0 28px 70px rgba(15, 23, 42, 0.16) !important;
+			backdrop-filter: blur(16px);
+		}
+
+		.front-auth-card > div[style*="fontSize\":\"36px"] {
+			position: static !important;
+			margin: 0 0 28px !important;
+			color: #0f172a !important;
+			font-size: 28px !important;
+			line-height: 1.25 !important;
+			font-weight: 900 !important;
+			letter-spacing: 0 !important;
+			text-align: left !important;
+		}
+
+		.front-auth-card .el-form-item {
+			width: 100% !important;
+			margin: 0 0 16px !important;
+			padding: 0 !important;
+		}
+
+		.front-auth-card .el-form-item ::v-deep .el-form-item__content {
+			display: block !important;
+			width: 100% !important;
+		}
+
+		.front-auth-card .el-form-item div[style*="lineHeight"] {
+			display: block !important;
+			width: 100% !important;
+			margin-bottom: 8px;
+			padding: 0 !important;
+			color: #334155 !important;
+			line-height: 22px !important;
+			text-align: left !important;
+			font-weight: 700;
+		}
+
+		.front-auth-card .el-input,
+		.front-auth-card .el-select {
+			width: 100% !important;
+		}
+
+		.front-auth-card .el-input ::v-deep .el-input__inner,
+		.front-auth-card .el-select ::v-deep .el-input__inner,
+		.front-auth-card .el-date-editor ::v-deep .el-input__inner {
+			width: 100% !important;
+			min-width: 0 !important;
+			height: 46px !important;
+			padding: 0 16px !important;
+			border: 1px solid #d1d5db !important;
+			border-radius: 12px !important;
+			background: #fff !important;
+			color: #111827 !important;
+			font-size: 15px !important;
+			outline: none;
+			transition: border-color 0.2s ease, box-shadow 0.2s ease;
+		}
+
+		.front-auth-card .el-input ::v-deep .el-input__inner:focus,
+		.front-auth-card .el-select ::v-deep .el-input__inner:focus {
+			border-color: #3b82f6 !important;
+			box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.16);
+		}
+
+		.front-auth-card ::v-deep .upload .upload-img,
+		.front-auth-card ::v-deep .el-upload-list .el-upload-list__item,
+		.front-auth-card ::v-deep .el-upload .el-icon-plus {
+			width: 124px !important;
+			height: 78px !important;
+			border: 1px dashed #93c5fd !important;
+			border-radius: 12px !important;
+			background: #f8fafc !important;
+			color: #3b82f6 !important;
+			font-size: 28px !important;
+			line-height: 78px !important;
+		}
+
+		.front-auth-card .el-button {
+			width: 100% !important;
+			height: 46px !important;
+			margin: 8px 0 0 !important;
+			border: 0 !important;
+			border-radius: 30px !important;
+			background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+			box-shadow: 0 16px 30px rgba(37, 99, 235, 0.24) !important;
+			color: #fff !important;
+			font-size: 16px !important;
+			font-weight: 800 !important;
+			letter-spacing: 0 !important;
+			transition: transform 0.2s ease, filter 0.2s ease;
+		}
+
+		.front-auth-card .el-button:hover {
+			filter: brightness(1.08);
+			transform: translateY(-1px);
+		}
+
+		.front-auth-card a {
+			width: auto !important;
+			margin: 18px 0 0 !important;
+			padding: 0 !important;
+			color: #2563eb !important;
+			text-align: left !important;
+			font-size: 14px !important;
+			font-weight: 700;
+			text-decoration: none !important;
+		}
+
+		.front-auth-card a:hover {
+			color: #1d4ed8 !important;
+		}
+
+		@media (max-width: 980px) {
+			&.front-register-page {
+				padding: 32px 20px;
+				flex-direction: column;
+				gap: 24px;
+			}
+
+			.front-register-visual {
+				width: min(100%, 460px);
+				min-height: auto;
+				padding: 30px;
+			}
+
+			.front-register-visual::after {
+				display: none;
+			}
+
+			.front-register-heading {
+				font-size: 32px;
+			}
+
+			.front-auth-card {
+				max-height: none;
+				overflow: visible;
+			}
+		}
 	}
 	.required {
 		position: relative;

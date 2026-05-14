@@ -14,9 +14,9 @@
 		  </div>
 		  <div :style='{"padding":"0px","margin":"20px 0 0","overflow":"hidden","color":"rgb(102, 102, 102)","background":"#fff","width":"100%","fontSize":"14px","lineHeight":"30px","height":"300px"}' v-html="aboutUsDetail.content"></div>
 		  <div :style='{"borderColor":"#ddd","top":"0","left":"0","background":"none","borderWidth":"0 0 2px","display":"block","width":"100%","position":"absolute","borderStyle":"solid","height":"48px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-jianlai-fanren.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-xuanhuan.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-kehuan.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
 		  <div :style='{"border":"0px solid #1d8001","cursor":"pointer","padding":"0 10px","margin":"0px 0 0","textAlign":"center","display":"block","right":"10px","top":"16px","borderRadius":"20px","background":"none","width":"auto","lineHeight":"20px","position":"absolute"}' @click="toDetail('aboutusDetail',aboutUsDetail)">
 		    <span :style='{"color":"#666","fontSize":"14px"}'>更多>></span>
 		    <span class="icon iconfont icon-jiantou09" :style='{"color":"#1d8001","fontSize":"14px","display":"none"}'></span>
@@ -35,9 +35,9 @@
 		  </div>
 		  <div :style='{"padding":"0px","margin":"20px 0 0","overflow":"hidden","color":"rgb(102, 102, 102)","background":"#fff","width":"100%","lineHeight":"30px","fontSize":"14px","textIndent":"2em","height":"360px","order":"2"}' v-html="systemIntroductionDetail.content"></div>
 		  <div :style='{"borderColor":"#ddd","top":"0","background":"none","borderWidth":"0 0 2px","display":"block","width":"100%","position":"absolute","right":"0","borderStyle":"solid","height":"48px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
-		  <div :style='{"width":"285px","background":"url(http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-jianlai-fanren.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-xuanhuan.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
+		  <div :style='{"width":"285px","background":"url(/dongman/upload/donghua/banner-kehuan.jpg) 0% 0% / cover no-repeat","display":"none","height":"100px"}' />
 		  <div :style='{"border":"0px solid #1d8001","cursor":"pointer","padding":"0 10px","margin":"0px auto","textAlign":"right","display":"flex","right":"10px","justifyContent":"center","top":"16px","borderRadius":"20px","background":"none","width":"auto","lineHeight":"20px","position":"absolute","order":"8"}' @click="toDetail('systemintroDetail',systemIntroductionDetail)">
 		    <span :style='{"color":"#666","fontSize":"14px"}'>更多>></span>
 		    <span class="icon iconfont icon-jiantou09" :style='{"color":"#1d8001","fontSize":"14px","display":"none"}'></span>
@@ -61,7 +61,7 @@
 		</div>
 		
 		<div class="title" :style='{"width":"100%","padding":"0","margin":"0 auto","background":"#b4ebcc","display":"block","height":"40px"}'>
-			<span :style='{"padding":"0 20px","color":"#fff","background":"url(http://codegen.caihongy.cn/20231012/60342d12bcdc4697b6c8dfdd2afa8617.jpg) no-repeat left center","display":"block","fontSize":"18px","lineHeight":"40px","fontWeight":"500"}'>公告信息</span>
+			<span :style='{"padding":"0 20px","color":"#fff","background":"url(/dongman/upload/donghua/banner-xuanhuan.jpg) no-repeat left center","display":"block","fontSize":"18px","lineHeight":"40px","fontWeight":"500"}'>公告信息</span>
 		</div>
 		
 			
@@ -93,7 +93,7 @@
 		    </div>
 			</template>
 		  </div>
-		  <div :style='{"width":"410px","padding":"68px 20px 10px","background":"url(http://codegen.caihongy.cn/20231012/eed72714b2d1454ba7d12c6a15c2a96a.jpg) no-repeat center top / 100% auto,#fff","height":"auto"}' class="right">
+		  <div :style='{"width":"410px","padding":"68px 20px 10px","background":"url(/dongman/upload/donghua/banner-kehuan.jpg) no-repeat center top / 100% auto,#fff","height":"auto"}' class="right">
 			<template v-for="(item,index) in newsList">
 		    <div v-if="index > 1" :style='{"cursor":"pointer","width":"100%","alignItems":"center","display":"flex","height":"auto"}' class="item" @click="toDetail('newsDetail', item)">
 		      <div class="dian"></div>
